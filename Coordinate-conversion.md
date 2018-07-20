@@ -1,3 +1,5 @@
+* GLTF is right handed
+* Unity is left handed
 * Both GLTF and Unity is, x-right and y-up.
 * GLTF is z-backward
 * Unity is z-forward
