@@ -1,5 +1,5 @@
 # glTF_KHR_draco_mesh_compression
-Detect can not load.
+Can not load.
 
 # /nodes/*/extra/targetNames
 Record morph target names.
