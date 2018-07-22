@@ -11,7 +11,7 @@ GameObject root = context.Root;
 
 # Export
 
-```
+```cs
 GameObject go; // input GameObject
 String path; // output file path
 
