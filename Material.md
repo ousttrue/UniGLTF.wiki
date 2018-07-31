@@ -11,8 +11,10 @@ StandardShader
 |TransparentCutout   |MASK                              |
 
 ## ToUnity
+* https://github.com/ousttrue/UniGLTF/blob/master/Core/Scripts/IO/gltfImporter.cs
 
 ## ToGLTF
+* https://github.com/ousttrue/UniGLTF/blob/master/Core/Scripts/IO/gltfExporter.cs#L165
 
 # Unlit
 https://github.com/KhronosGroup/glTF/blob/master/extensions/2.0/Khronos/KHR_materials_unlit/README.md
