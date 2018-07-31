@@ -1,3 +1,4 @@
+* https://github.com/ousttrue/UniGLTF/issues/12
 
 # PBR
 
