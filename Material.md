@@ -47,7 +47,7 @@ https://github.com/KhronosGroup/glTF/blob/master/extensions/2.0/Khronos/KHR_mate
 |Unlit/Color          |                    |
 |Unlit/Texture           |                 |
 |Unlit/Transparent       |                 |
-|Unlit/Transparent Cutout|                 |
+|Unlit/Transparent Cutout|  material.alphaCutoff               |
 
 ## ToUnity
 
