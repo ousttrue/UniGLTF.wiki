@@ -58,3 +58,15 @@ https://github.com/KhronosGroup/glTF/blob/master/extensions/2.0/Khronos/KHR_mate
 |Standard(Opaque)        |disable          |OPAQUE |
 |Standard(Transparent)   |disable          |BLEND  |
 |Standard(Cutout)        |disable          |MASK   |
+
+# Material Requirement
+
+* baseColorFactor(White)
+* metallicFactor(0)
+* roughnessFactor(1)
+* baseColorTexture(White)
+* double Sided(false)
+* alphaMode OPAQUE, BLEND, MASK(OPAQUE)
+* emissiveFactor(0, 0, 0)
+
+* vertexColor ?
