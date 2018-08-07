@@ -52,7 +52,7 @@ https://github.com/KhronosGroup/glTF/blob/master/extensions/2.0/Khronos/KHR_mate
 
 |Unity Shader(Render Type)|KHR_materials_unlit |material.alphaCutoff|
 |---------------------|--------------------|--------------------|
-|Unlit/Texture           |enable           |OPAQUE |
+|Unlit/Texture or Unlit/Color|enable           |OPAQUE |
 |Unlit/Transparent       |enable           |BLEND  |
 |Unlit/Transparent Cutout|enable           |MASK   |
 |Standard(Opaque)        |disable          |OPAQUE |
