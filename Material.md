@@ -5,6 +5,8 @@
 |PBR  |🙆     | △      |
 |UNLIT|-       | -      |
 
+* https://github.com/KhronosGroup/glTF/tree/master/specification/2.0#reference-material
+
 # PBR
 
 StandardShader        
