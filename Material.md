@@ -50,7 +50,7 @@ https://github.com/KhronosGroup/glTF/blob/master/extensions/2.0/Khronos/KHR_mate
 ]
 ```
 
-|Unity                |KHR_materials_unlit |material.alphaCutoff|
+|Unity Shader(Render Type)|KHR_materials_unlit |material.alphaCutoff|
 |---------------------|--------------------|--------------------|
 |Unlit/Texture           |enable           |OPAQUE |
 |Unlit/Transparent       |enable           |BLEND  |
