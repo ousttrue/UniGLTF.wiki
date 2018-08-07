@@ -50,13 +50,11 @@ https://github.com/KhronosGroup/glTF/blob/master/extensions/2.0/Khronos/KHR_mate
 ]
 ```
 
-|Unity                |KHR_materials_unlit |
-|---------------------|--------------------|
-|Unlit/Color          |                    |
-|Unlit/Texture           |                 |
-|Unlit/Transparent       |                 |
-|Unlit/Transparent Cutout|  material.alphaCutoff               |
-
-## ToUnity
-
-## ToGLTF
+|Unity                |KHR_materials_unlit |material.alphaCutoff|
+|---------------------|--------------------|--------------------|
+|Unlit/Texture           |enable           |OPAQUE |
+|Unlit/Transparent       |enable           |BLEND  |
+|Unlit/Transparent Cutout|enable           |MASK   |
+|Standard(Opaque)        |disable          |OPAQUE |
+|Standard(Transparent)   |disable          |BLEND  |
+|Standard(Cutout)        |disable          |MASK   |
