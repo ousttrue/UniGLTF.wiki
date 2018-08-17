@@ -2,7 +2,7 @@
 * https://github.com/KhronosGroup/glTF/tree/master/specification/2.0#reference-material
 * https://github.com/KhronosGroup/glTF/blob/master/extensions/2.0/Khronos/KHR_materials_unlit/README.md
 
-# [x] Color
+# ✅ Color
 
 |GLTF|Unity| |
 |----|-----|-|
@@ -15,7 +15,7 @@
 
 # [ ] Emission
 
-# [x] Alpha
+# ✅ Alpha
 
 |Unity RenderType Tag|	glTFのmaterial.alphaModeプロパティ|
 |--------------------|-----------------------------------|
@@ -29,7 +29,7 @@ Require custom shader
 # [ ] VertexColor
 Require custom shader
 
-# [x] Shader selector for KHR_material_unlit 
+# ✅ Shader selector for KHR_material_unlit 
 
 |baseColorFactor|baseColorTexture|alpha mode|Unity shader|
 |-----------|--------------------|----------|------------|
@@ -43,7 +43,7 @@ Require custom shader
 |           |o                   |CUTOUT    |`Unlit/Transparent Cutout`|
 |o          |o                   |CUTOUT    |*require custom shader*|
 
-# [x] Default params of KHR_material_unlit
+# ✅ Default params of KHR_material_unlit
 * https://github.com/KhronosGroup/glTF/blob/master/extensions/2.0/Khronos/KHR_materials_unlit/README.md#extension-compatibility-and-fallback-materials
 
 * https://github.com/ousttrue/UniGLTF/blob/8516dab5532d72d43a2d61995363814c63a83c17/Core/Scripts/Format/ExtensionsAndExtras/KHR_materials_unlit.cs#L14
