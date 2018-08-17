@@ -43,13 +43,16 @@
 ## ✅ Import
 ## [ ] Export
 
-# ✅ Alpha
+# Alpha
 
 |Unity RenderType Tag|	glTFのmaterial.alphaModeプロパティ|
 |--------------------|-----------------------------------|
 |Opaque	             |OPAQUE (デフォルトなので出力は不要)|
 |Transparent	     |BLEND                            |
 |TransparentCutout   |MASK                              |
+
+## [ ] Import
+## ✅ Export
 
 # [ ] DoubleSided=true
 Require custom shader
@@ -70,6 +73,10 @@ Require custom shader
 |o          |                    |CUTOUT    |----|
 |           |o                   |CUTOUT    |`Unlit/Transparent Cutout`|
 |o          |o                   |CUTOUT    |*require custom shader*|
+
+## [ ] Import
+
+## ✅ Export
 
 # ✅ Default params of KHR_material_unlit
 * https://github.com/KhronosGroup/glTF/blob/master/extensions/2.0/Khronos/KHR_materials_unlit/README.md#extension-compatibility-and-fallback-materials
