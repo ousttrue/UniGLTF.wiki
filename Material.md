@@ -9,7 +9,7 @@
 |`/materials/*/pbrMetallicRoughness/baseColorFactor`| `material.color` | shorthand of ``material.SetColor("_Color", color)`` |
 |`/materials/*/pbrMetallicRoughness/baseColorTexture`| `material.mainTexture` | shorthand of ``material.SetTexture("_MainTex", texture)`` |
 
-# Metallic Roughness
+# Metallic Roughness & Occlusion
 
 * Incompatible texture format
 
@@ -32,11 +32,16 @@
 ## [ ] Export
 
 
-# [ ] NormalMap
+# NormalMap
 
-# [ ] Occlusion
+## ✅ Import
+## ✅ Export
 
-# [ ] Emission
+* Unpack DXT5 Texture
+
+# Emission
+## ✅ Import
+## [ ] Export
 
 # ✅ Alpha
 
