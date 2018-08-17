@@ -60,7 +60,7 @@ Require custom shader
 # [ ] VertexColor
 Require custom shader
 
-# ✅ Shader selector for KHR_material_unlit 
+# Shader selector for KHR_material_unlit 
 
 |baseColorFactor|baseColorTexture|alpha mode|Unity shader|
 |-----------|--------------------|----------|------------|
