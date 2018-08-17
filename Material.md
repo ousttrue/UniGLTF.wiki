@@ -32,12 +32,12 @@
 
 |baseColorFactor|baseColorTexture|alpha mode|Unity shader|
 |-----------|--------------------|----------|------------|
-|o          |                    |OPAQUE    |Unlit/Color|
-|           |o                   |OPAQUE    |Unlit/Texture|
+|o          |                    |OPAQUE    |`Unlit/Color`|
+|           |o                   |OPAQUE    |`Unlit/Texture`|
 |o          |o                   |OPAQUE    |*require custom shader*|
 |o          |                    |BLEND     |*require custom shader*|
-|           |o                   |BLEND     |Unlit/Transparent|
+|           |o                   |BLEND     |`Unlit/Transparent`|
 |o          |o                   |BLEND     |*require custom shader*|
 |o          |                    |CUTOUT    |----|
-|           |o                   |CUTOUT    |Unlit/Transparent Cutout|
+|           |o                   |CUTOUT    |`Unlit/Transparent Cutout`|
 |o          |o                   |CUTOUT    |*require custom shader*|
