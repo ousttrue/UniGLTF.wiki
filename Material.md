@@ -9,6 +9,29 @@
 |`/materials/*/pbrMetallicRoughness/baseColorFactor`| `material.color` | shorthand of ``material.SetColor("_Color", color)`` |
 |`/materials/*/pbrMetallicRoughness/baseColorTexture`| `material.mainTexture` | shorthand of ``material.SetTexture("_MainTex", texture)`` |
 
+# Metallic Roughness
+
+* Incompatible texture format
+
+## ✅ Import
+
+```cs
+        // gltf to unity
+        static Color32 ConvertMetallicRoughnessOcclusion(Color32 src)
+        {
+            return new Color32
+            {
+                r = src.b, // metallic
+                g = src.r, // occlusion
+                b = 0,
+                a = (byte)(255 - src.g), // smoothness
+            };
+        }
+```
+
+## [ ] Export
+
+
 # [ ] NormalMap
 
 # [ ] Occlusion
