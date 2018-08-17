@@ -23,10 +23,11 @@
 |Transparent	     |BLEND                            |
 |TransparentCutout   |MASK                              |
 
-# RequireMent
+# DoubleSided=true
+Require custom shader
 
-* doubleSided=true
-* vertexColor
+# VertexColor
+Require custom shader
 
 # Shader selector for KHR_material_unlit 
 
@@ -41,3 +42,5 @@
 |o          |                    |CUTOUT    |----|
 |           |o                   |CUTOUT    |`Unlit/Transparent Cutout`|
 |o          |o                   |CUTOUT    |*require custom shader*|
+
+# default params of KHR_material_unlit
