@@ -2,20 +2,20 @@
 * https://github.com/KhronosGroup/glTF/tree/master/specification/2.0#reference-material
 * https://github.com/KhronosGroup/glTF/blob/master/extensions/2.0/Khronos/KHR_materials_unlit/README.md
 
-# Color
+# [x] Color
 
 |GLTF|Unity| |
 |----|-----|-|
 |`/materials/*/pbrMetallicRoughness/baseColorFactor`| `material.color` | shorthand of ``material.SetColor("_Color", color)`` |
 |`/materials/*/pbrMetallicRoughness/baseColorTexture`| `material.mainTexture` | shorthand of ``material.SetTexture("_MainTex", texture)`` |
 
-# NormalMap
+# [ ] NormalMap
 
-# Occlusion
+# [ ] Occlusion
 
-# Emission
+# [ ] Emission
 
-# Alpha
+# [x] Alpha
 
 |Unity RenderType Tag|	glTFのmaterial.alphaModeプロパティ|
 |--------------------|-----------------------------------|
@@ -23,13 +23,13 @@
 |Transparent	     |BLEND                            |
 |TransparentCutout   |MASK                              |
 
-# DoubleSided=true
+# [ ] DoubleSided=true
 Require custom shader
 
-# VertexColor
+# [ ] VertexColor
 Require custom shader
 
-# Shader selector for KHR_material_unlit 
+# [x] Shader selector for KHR_material_unlit 
 
 |baseColorFactor|baseColorTexture|alpha mode|Unity shader|
 |-----------|--------------------|----------|------------|
@@ -43,4 +43,7 @@ Require custom shader
 |           |o                   |CUTOUT    |`Unlit/Transparent Cutout`|
 |o          |o                   |CUTOUT    |*require custom shader*|
 
-# default params of KHR_material_unlit
+# [x] Default params of KHR_material_unlit
+* https://github.com/KhronosGroup/glTF/blob/master/extensions/2.0/Khronos/KHR_materials_unlit/README.md#extension-compatibility-and-fallback-materials
+
+* https://github.com/ousttrue/UniGLTF/blob/8516dab5532d72d43a2d61995363814c63a83c17/Core/Scripts/Format/ExtensionsAndExtras/KHR_materials_unlit.cs#L14
