@@ -3,8 +3,9 @@ Mark TextureImporter as normalMap
 * https://github.com/ousttrue/UniGLTF/issues/1
 
 ```cs
-public void MarkTextureAssetAsNormalMap()
+public void MarkTextureAssetAsNormalMap(Texture texture)
 {
+    var assetPath = AssetDatabase.GetAssetPath(texture);
     if (string.IsNullOrEmpty(assetPath))
         return;
 
