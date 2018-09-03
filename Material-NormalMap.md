@@ -1,4 +1,4 @@
-# Editor Import
+# Editor import
 Mark TextureImporter as normalMap 
 * https://github.com/ousttrue/UniGLTF/issues/1
 
@@ -17,7 +17,7 @@ Mark TextureImporter as normalMap
         }
 ```
 
-# RunTime Import
+# RunTime import
 Convert texture
 * https://github.com/ousttrue/UniGLTF/issues/21
 
