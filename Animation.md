@@ -13,3 +13,8 @@ https://github.com/ousttrue/UniGLTF/blob/9cac85503f364874f9f43106898374714c40988
 
 # Runtime export
 cannot
+
+# Memo
+
+Legacy, Generic, Humanoid
+
