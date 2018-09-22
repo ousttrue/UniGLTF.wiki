@@ -1,4 +1,4 @@
-# From file
+# Runtime
 
 ```cs
 //
@@ -17,4 +17,18 @@ context.Load();
 context.ShowMeshes();
 context.EnableUpdateWhenOffscreen();
 context.Root.name = Path.GetFileNameWithoutExtension(path);
+```
+
+# Asynchronous
+
+```cs
+//
+// UniGLTF-1.22
+//
+public static void LoadVrmAsync(string path, Byte[] bytes, Action<GameObject> onLoaded, Action<Exception> onError = null, bool show = true)
+{
+    var context = new ImporterContext();
+    context.Parse(path, bytes);
+    context.LoadAsync(onLoaded, onError, show);
+}
 ```
