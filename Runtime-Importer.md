@@ -9,7 +9,7 @@ if (string.IsNullOrEmpty(path))
 {
     return;
 }
-Debug.LogFormat("[OnClick] {0}", path);
+Debug.LogFormat("open: {0}", path);
 
 var context = new ImporterContext();
 context.Parse(path, bytes);
